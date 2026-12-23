@@ -1,4 +1,4 @@
-# Phantap
+# Phantom Tap
 
 Ghost your phone. Een klikbare proefversie; hij zet nog geen echte apps op slot.
 
